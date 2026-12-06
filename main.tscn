@@ -1,3 +1,48 @@
 [gd_scene format=3 uid="uid://c7xg5mhonn1rf"]
 
+[ext_resource type="Texture2D" uid="uid://dtdky3hupg4gg" path="res://maninthemachine.png" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://rxvk2efskg15" path="res://bg.png" id="2_h2yge"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2yge"]
+atlas = ExtResource("2_0xm2m")
+region = Rect2(0, 0, 30, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1bvp3"]
+atlas = ExtResource("2_0xm2m")
+region = Rect2(30, 0, 30, 60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lquwl"]
+atlas = ExtResource("2_0xm2m")
+region = Rect2(60, 0, 30, 60)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_it8ie"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2yge")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1bvp3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lquwl")
+}],
+"loop": 1,
+"name": &"walking",
+"speed": 5.0
+}]
+
 [node name="Node2D" type="Node2D" unique_id=1576785758]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1355300335]
+position = Vector2(416, 287)
+sprite_frames = SubResource("SpriteFrames_it8ie")
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=967643627]
+position = Vector2(576, 324)
+texture = ExtResource("2_h2yge")
