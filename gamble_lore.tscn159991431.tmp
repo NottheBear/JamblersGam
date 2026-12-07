@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cd161wwvykhfl"]
+
+[ext_resource type="Script" uid="uid://cb4q6l34bls8u" path="res://gamble_lore.gd" id="1_4d5r8"]
+[ext_resource type="Texture2D" uid="uid://d1djnyit8q3f4" path="res://coin.png" id="2_wxq3c"]
+
+[node name="Node2D" type="Node2D" unique_id=730957565 node_paths=PackedStringArray("sprites")]
+script = ExtResource("1_4d5r8")
+sprites = [NodePath("coin")]
+
+[node name="coin" type="Sprite2D" parent="." unique_id=691309680]
+visible = false
+scale = Vector2(2.44, 2.44)
+texture = ExtResource("2_wxq3c")
+
+[node name="Timer" type="Timer" parent="." unique_id=821148786]
+wait_time = 0.67
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

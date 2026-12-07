@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cd161wwvykhfl"]
+
+[ext_resource type="Script" uid="uid://cb4q6l34bls8u" path="res://gamble_lore.gd" id="1_4d5r8"]
+[ext_resource type="Texture2D" uid="uid://d1djnyit8q3f4" path="res://coin.png" id="2_wxq3c"]
+[ext_resource type="Texture2D" uid="uid://dy30xm84fok2k" path="res://stick.png" id="3_wxq3c"]
+[ext_resource type="Texture2D" uid="uid://dc8wu80sditcx" path="res://brick.png" id="4_76ile"]
+[ext_resource type="AudioStream" uid="uid://cm5ri4s4yjaqo" path="res://SPIN.mp3" id="5_e5b6v"]
+
+[node name="Node2D" type="Node2D" unique_id=730957565 node_paths=PackedStringArray("sprites")]
+script = ExtResource("1_4d5r8")
+sprites = [NodePath("coin"), NodePath("Stick"), NodePath("Brick")]
+
+[node name="coin" type="Sprite2D" parent="." unique_id=691309680]
+visible = false
+scale = Vector2(2.44, 2.44)
+texture = ExtResource("2_wxq3c")
+
+[node name="Timer" type="Timer" parent="." unique_id=821148786]
+wait_time = 0.67
+one_shot = true
+
+[node name="Stick" type="Sprite2D" parent="." unique_id=43141789]
+visible = false
+scale = Vector2(2.44, 2.44)
+texture = ExtResource("3_wxq3c")
+
+[node name="Brick" type="Sprite2D" parent="." unique_id=343567924]
+visible = false
+scale = Vector2(2.44, 2.44)
+texture = ExtResource("4_76ile")
+
+[node name="Spin" type="AudioStreamPlayer" parent="." unique_id=1475346011]
+stream = ExtResource("5_e5b6v")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

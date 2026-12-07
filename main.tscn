@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://c7xg5mhonn1rf"]
 
+[ext_resource type="Script" uid="uid://blrtdo5bbvddo" path="res://Node.gd" id="1_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://dtdky3hupg4gg" path="res://maninthemachine.png" id="2_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://rxvk2efskg15" path="res://bg.png" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cd161wwvykhfl" path="res://gamble_lore.tscn" id="4_1bvp3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h2yge"]
 atlas = ExtResource("2_0xm2m")
@@ -34,15 +36,38 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walking",
-"speed": 5.0
+"speed": 3.0
 }]
 
 [node name="Node2D" type="Node2D" unique_id=1576785758]
+script = ExtResource("1_1bvp3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1355300335]
-position = Vector2(416, 287)
+position = Vector2(323.00003, 381.00003)
+scale = Vector2(1.875, 1.875)
 sprite_frames = SubResource("SpriteFrames_it8ie")
+animation = &"walking"
+frame = 1
+frame_progress = 0.4477862
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=967643627]
 position = Vector2(576, 324)
 texture = ExtResource("2_h2yge")
+
+[node name="Button" type="Button" parent="." unique_id=868805210]
+offset_left = 730.0
+offset_top = 493.0
+offset_right = 836.0
+offset_bottom = 524.0
+text = "GAMBLE PLZ"
+
+[node name="Node2D" parent="." unique_id=730957565 instance=ExtResource("4_1bvp3")]
+position = Vector2(497, 567)
+
+[node name="2 gamble item" parent="." unique_id=5049653 instance=ExtResource("4_1bvp3")]
+position = Vector2(582, 571)
+
+[node name="3rd" parent="." unique_id=2033733712 instance=ExtResource("4_1bvp3")]
+position = Vector2(670, 572)
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
