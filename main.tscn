@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dtdky3hupg4gg" path="res://maninthemachine.png" id="2_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://rxvk2efskg15" path="res://bg.png" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://cd161wwvykhfl" path="res://gamble_lore.tscn" id="4_1bvp3"]
+[ext_resource type="AudioStream" uid="uid://b3sok34qhutej" path="res://easy go rock all day.mp3" id="5_lquwl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h2yge"]
 atlas = ExtResource("2_0xm2m")
@@ -69,5 +70,11 @@ position = Vector2(582, 571)
 
 [node name="3rd" parent="." unique_id=2033733712 instance=ExtResource("4_1bvp3")]
 position = Vector2(670, 572)
+
+[node name="EasyGoRockAllDay" type="AudioStreamPlayer" parent="." unique_id=1242221354]
+stream = ExtResource("5_lquwl")
+volume_db = -13.684
+autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
