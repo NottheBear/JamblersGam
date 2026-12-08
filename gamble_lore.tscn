@@ -31,5 +31,6 @@ texture = ExtResource("4_76ile")
 
 [node name="Spin" type="AudioStreamPlayer" parent="." unique_id=1475346011]
 stream = ExtResource("5_e5b6v")
+volume_db = -5.0
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

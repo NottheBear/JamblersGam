@@ -50,7 +50,7 @@ sprite_frames = SubResource("SpriteFrames_it8ie")
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=967643627]
 z_index = 50
-position = Vector2(582, 324)
+position = Vector2(576, 324)
 texture = ExtResource("2_h2yge")
 
 [node name="Button" type="Button" parent="." unique_id=868805210]

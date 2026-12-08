@@ -11,7 +11,6 @@ func _on_button_pressed() -> void:
 		return
 	else:
 		is_spinning = true
-	
 	await gamble_all_three()
 	$"gamble 1".gamble()
 	$"gamble 2".gamble()
