@@ -44,31 +44,29 @@ animations = [{
 script = ExtResource("1_1bvp3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1355300335]
-position = Vector2(323.00003, 381.00003)
+position = Vector2(389.00003, 290.00003)
 scale = Vector2(1.875, 1.875)
 sprite_frames = SubResource("SpriteFrames_it8ie")
-animation = &"walking"
-frame = 1
-frame_progress = 0.4477862
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=967643627]
-position = Vector2(576, 324)
+z_index = 50
+position = Vector2(582, 324)
 texture = ExtResource("2_h2yge")
 
 [node name="Button" type="Button" parent="." unique_id=868805210]
-offset_left = 730.0
-offset_top = 493.0
-offset_right = 836.0
-offset_bottom = 524.0
-text = "GAMBLE PLZ"
+offset_left = 711.0
+offset_top = 509.0
+offset_right = 801.0
+offset_bottom = 619.0
+text = "insert coin"
 
-[node name="Node2D" parent="." unique_id=730957565 instance=ExtResource("4_1bvp3")]
+[node name="gamble 1" parent="." unique_id=730957565 instance=ExtResource("4_1bvp3")]
 position = Vector2(497, 567)
 
-[node name="2 gamble item" parent="." unique_id=5049653 instance=ExtResource("4_1bvp3")]
+[node name="gamble 2" parent="." unique_id=5049653 instance=ExtResource("4_1bvp3")]
 position = Vector2(582, 571)
 
-[node name="3rd" parent="." unique_id=2033733712 instance=ExtResource("4_1bvp3")]
+[node name="gamble 3" parent="." unique_id=2033733712 instance=ExtResource("4_1bvp3")]
 position = Vector2(670, 572)
 
 [node name="EasyGoRockAllDay" type="AudioStreamPlayer" parent="." unique_id=1242221354]
