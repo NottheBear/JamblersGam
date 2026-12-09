@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://vttxfl5cd8ya"]
+
+[ext_resource type="Script" uid="uid://bv46a6r42ebot" path="res://inv.gd" id="1_kmlj5"]
+
+[node name="Control" type="Control" unique_id=792680657]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kmlj5")
+
+[node name="ItemList" type="ItemList" parent="." unique_id=309101739]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -3.0
+offset_right = 43.0
+offset_bottom = 107.0
+auto_width = true
+auto_height = true

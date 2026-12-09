@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://rxvk2efskg15" path="res://bg.png" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://cd161wwvykhfl" path="res://gamble_lore.tscn" id="4_1bvp3"]
 [ext_resource type="AudioStream" uid="uid://b3sok34qhutej" path="res://easy go rock all day.mp3" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://vttxfl5cd8ya" path="res://inv.tscn" id="6_7mycd"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h2yge"]
 atlas = ExtResource("2_0xm2m")
@@ -74,5 +75,12 @@ stream = ExtResource("5_lquwl")
 volume_db = -13.684
 autoplay = true
 parameters/looping = true
+
+[node name="Control" parent="." unique_id=792680657 instance=ExtResource("6_7mycd")]
+z_index = 4096
+offset_left = 293.0
+offset_top = 146.0
+offset_right = 293.0
+offset_bottom = 146.0
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
